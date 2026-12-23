@@ -1,0 +1,15 @@
+{
+  "title": "LoRaWAN 1.0.3 规范中文译本",
+  "description": "《LoRaWAN Specification v1.0.3》中英对照中文译本在线电子书（社区翻译，非官方）",
+  "author": "xuzhenxing（原译） / LoRa Alliance（原文）",
+  "language": "zh-hans",
+  "styles": {
+    "website": "styles/website.css"
+  },
+  "links": {
+    "sidebar": {
+      "原译文仓库（openxzx）": "https://github.com/openxzx/lorawan-specification-translation",
+      "LoRa Alliance 官网": "https://lora-alliance.org/"
+    }
+  }
+}

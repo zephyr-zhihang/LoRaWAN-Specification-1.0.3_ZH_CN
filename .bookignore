@@ -1,0 +1,11 @@
+# HonKit 不发布的文件/目录（仅用于构建与仓库维护）
+.github
+.gitignore
+.bookignore
+.git
+node_modules
+_book
+package.json
+package-lock.json
+scripts
+LICENSE

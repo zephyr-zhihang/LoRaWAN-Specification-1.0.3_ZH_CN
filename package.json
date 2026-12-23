@@ -1,0 +1,12 @@
+{
+  "name": "lorawan-specification-1.0.3-zh-cn",
+  "version": "1.0.3",
+  "private": true,
+  "description": "LoRaWAN 1.0.3 规范中文译本（中英对照）—— GitHub Pages / HonKit 构建配置",
+  "scripts": {
+    "build": "node scripts/build.cjs"
+  },
+  "devDependencies": {
+    "honkit": "8.1.0"
+  }
+}
